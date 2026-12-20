@@ -62,3 +62,7 @@ Open `frontend/index.html` in browser.
 | Keycloak | http://localhost:10081 |
 | Kafka | localhost:11092 |
 | Qdrant | http://localhost:10633 |
+
+## Contributor Note
+
+This repository is a fork of the team project [`DevelSSN/ai-lms`](https://github.com/DevelSSN/ai-lms) (tag `v2.1`). Because the final codebase was consolidated and uploaded through a single repository, individual commit history is not reflected here. My primary contributions focused on the **AI/ML orchestration layer, hybrid intent routing, RAG pipeline, Redis-backed conversation memory, and Quarkus backend services** (Kafka, Keycloak, PostgreSQL, MinIO).
